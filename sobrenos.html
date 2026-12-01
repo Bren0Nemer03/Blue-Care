@@ -1,0 +1,592 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blue & Care - Sobre Nós</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <style>
+        * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #f6f7f9;
+  font-family: 'Poppins', sans-serif;
+  color: #1f2937;
+}
+
+.container {
+  width: 100%;
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+/* HEADER */
+header {
+  background: white;
+  min-height: 120px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+  padding: 20px 30px;
+  border-bottom: 1px solid #eee;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.04);
+  flex-wrap: wrap;
+}
+
+header a {
+  text-decoration: none;
+  color: #6b7280;
+  font-size: 17px;
+  font-weight: 500;
+  position: relative;
+  transition: 0.3s;
+}
+
+header a:hover {
+  color: #5c8ec6;
+}
+
+header a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -8px;
+  width: 0%;
+  height: 2px;
+  background: #5c8ec6;
+  transition: 0.3s;
+}
+
+header a:hover::after {
+  width: 100%;
+}
+
+.logo-area {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logo {
+  width: 100px;
+  max-width: 100%;
+  background: #f1f6fd;
+  padding: 12px;
+  border-radius: 50%;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.logo-nome {
+  font-size: 22px;
+  font-weight: 700;
+  color: #5c8ec6;
+}
+
+/* MAIN */
+.sobre-page {
+  padding: 35px 0 60px;
+}
+
+/* HERO */
+.sobre-hero {
+  background: #f4f5f8;
+  border: 1px solid #e2e5ea;
+  border-radius: 30px;
+  padding: 60px;
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  gap: 40px;
+  align-items: center;
+  margin-bottom: 35px;
+}
+
+.mini-titulo {
+  display: inline-block;
+  font-size: 16px;
+  font-weight: 600;
+  color: #5c8ec6;
+  margin-bottom: 14px;
+}
+
+.sobre-hero-texto h1 {
+  font-size: 64px;
+  line-height: 1;
+  color: #23497a;
+  margin-bottom: 20px;
+  font-weight: 700;
+}
+
+.sobre-hero-texto p {
+  font-size: 22px;
+  line-height: 1.5;
+  color: #4d6380;
+  max-width: 560px;
+  margin-bottom: 30px;
+}
+
+.btn-principal {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  background: #1e4f89;
+  color: #fff;
+  padding: 14px 28px;
+  border-radius: 999px;
+  font-size: 15px;
+  font-weight: 500;
+  transition: 0.3s;
+  box-shadow: 0 8px 18px rgba(30, 79, 137, 0.15);
+}
+
+.btn-principal:hover {
+  background: #2e68ac;
+}
+
+.sobre-hero-imagem {
+  display: flex;
+  justify-content: center;
+}
+
+.sobre-hero-imagem img {
+  width: 100%;
+  max-width: 420px;
+  object-fit: contain;
+}
+
+/* BLOCO INFO */
+.bloco-info {
+  display: grid;
+  grid-template-columns: 1.3fr 0.9fr;
+  gap: 24px;
+  margin-bottom: 30px;
+}
+
+.info-card {
+  background: #f4f5f8;
+  border-radius: 28px;
+  padding: 40px;
+  border: 1px solid #e7eaee;
+}
+
+.texto-grande h2 {
+  font-size: 40px;
+  color: #23497a;
+  margin-bottom: 18px;
+}
+
+.texto-grande p {
+  font-size: 18px;
+  line-height: 1.8;
+  color: #61728a;
+  max-width: 680px;
+}
+
+.imagem-card {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.imagem-card img {
+  width: 100%;
+  max-width: 240px;
+  object-fit: contain;
+}
+
+/* VALORES */
+.valores-faixa {
+  background: #efedec;
+  border-radius: 34px;
+  padding: 30px 34px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  margin-bottom: 30px;
+}
+
+.valor-item h3 {
+  font-size: 26px;
+  color: #23497a;
+  margin-bottom: 12px;
+}
+
+.valor-item p {
+  font-size: 15px;
+  line-height: 1.7;
+  color: #5f6773;
+}
+
+/* HISTORIA */
+.historia-section {
+  display: grid;
+  grid-template-columns: 0.95fr 1.2fr;
+  gap: 24px;
+}
+
+.historia-imagem,
+.historia-texto {
+  background: #f4f5f8;
+  border-radius: 28px;
+  border: 1px solid #e7eaee;
+}
+
+.historia-imagem {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 30px;
+}
+
+.historia-imagem img {
+  width: 100%;
+  max-width: 280px;
+  object-fit: contain;
+}
+
+.historia-texto {
+  padding: 45px 40px;
+}
+
+.historia-texto h2 {
+  font-size: 48px;
+  line-height: 1.15;
+  color: #23497a;
+  margin-bottom: 18px;
+  max-width: 500px;
+}
+
+.historia-texto p {
+  font-size: 17px;
+  line-height: 1.8;
+  color: #73839a;
+  max-width: 620px;
+  margin-bottom: 16px;
+}
+
+.btn-secundario {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  background: #2f57a1;
+  color: #fff;
+  padding: 13px 22px;
+  border-radius: 999px;
+  font-size: 14px;
+  font-weight: 500;
+  transition: 0.3s;
+  margin-top: 8px;
+}
+
+.btn-secundario:hover {
+  background: #456fbd;
+}
+
+/* FOOTER */
+.footer {
+  margin-top: 60px;
+  background: #ffffff;
+  border-top: 1px solid #e5e5e5;
+  padding: 50px 0;
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.footer-logo img {
+  width: 70px;
+}
+
+.footer-section {
+  min-width: 160px;
+}
+
+.footer-section h4 {
+  color: #4a90e2;
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+.footer-section p {
+  margin: 5px 0;
+  color: #555;
+  font-size: 14px;
+}
+
+.footer-social {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.social-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.social-item img {
+  width: 20px;
+}
+
+.social-item span {
+  font-size: 14px;
+  color: #555;
+}
+
+/* RESPONSIVO */
+@media (max-width: 1100px) {
+  .header-container {
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 20px 0;
+  }
+
+  .sobre-hero,
+  .bloco-info,
+  .historia-section {
+    grid-template-columns: 1fr;
+  }
+
+  .valores-faixa {
+    grid-template-columns: 1fr;
+  }
+
+  .sobre-hero {
+    text-align: center;
+    padding: 40px 28px;
+  }
+
+  .sobre-hero-texto p {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .sobre-hero-texto h1 {
+    font-size: 50px;
+  }
+
+  .historia-texto {
+    text-align: center;
+  }
+
+  .historia-texto h2,
+  .historia-texto p {
+    max-width: 100%;
+  }
+}
+
+@media (max-width: 768px) {
+  .nav-left,
+  .nav-right {
+    gap: 16px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .sobre-hero-texto h1 {
+    font-size: 40px;
+  }
+
+  .sobre-hero-texto p {
+    font-size: 18px;
+  }
+
+  .texto-grande h2,
+  .historia-texto h2 {
+    font-size: 34px;
+  }
+}
+
+@media (max-width: 576px) {
+  .container {
+    padding: 0 14px;
+  }
+
+  .logo {
+    width: 74px;
+    height: 74px;
+  }
+
+  .sobre-hero,
+  .info-card,
+  .historia-texto,
+  .historia-imagem {
+    padding: 26px 20px;
+    border-radius: 20px;
+  }
+
+  .valores-faixa {
+    padding: 24px 20px;
+    border-radius: 24px;
+  }
+
+  .sobre-hero-texto h1 {
+    font-size: 34px;
+  }
+
+  .btn-principal,
+  .btn-secundario {
+    width: 100%;
+  }
+}
+    </style>
+
+  
+<header class="d-flex flex-wrap justify-content-center align-items-center gap-3 py-3 shadow-sm bg-white border-bottom">
+  <a href="home2.html">Home</a>
+  <a href="index.html">Produtos</a>
+  <a href="#">Beleza</a>
+
+  <div class="logo-area d-flex align-items-center gap-2">
+    <img src="img/logo completa.png" class="logo" alt="Logo">
+  </div>
+
+  <a href="#">Kits</a>
+  <a href="#">Mamãe e bebê</a>
+  <a href="#">Sobre Nós</a>
+</header>
+
+
+  <main class="sobre-page">
+    <div class="container">
+
+      <!-- HERO SOBRE -->
+      <section class="sobre-hero">
+        <div class="sobre-hero-texto">
+          <span class="mini-titulo">Blue & Care</span>
+          <h1>Sobre Nós</h1>
+          <p>
+            Cuidamos da sua saúde e do seu bem-estar com produtos de qualidade,
+            inovação e confiança para toda a família.
+          </p>
+          <a href="#" class="btn-principal">CONHECER PRODUTOS</a>
+        </div>
+
+        <div class="sobre-hero-imagem">
+          <img src="img/sobre nos.png" alt="Produtos Blue & Care">
+        </div>
+      </section>
+
+      <!-- BLOCO MISSÃO -->
+      <section class="bloco-info">
+        <div class="info-card texto-grande">
+          <h2>Nossa Missão</h2>
+          <p>
+            A Blue & Care nasceu com o propósito de tornar o cuidado diário
+            mais simples, acessível e moderno. Nossa missão é oferecer
+            soluções em saúde, beleza e bem-estar com uma experiência leve,
+            confiável e acolhedora.
+          </p>
+        </div>
+
+        <div class="info-card imagem-card">
+          <img src="img/missao.png" alt="Produto Blue & Care">
+        </div>
+      </section>
+
+      <!-- VALORES -->
+      <section class="valores-faixa">
+        <div class="valor-item">
+          <h3>Confiança</h3>
+          <p>Produtos pensados para gerar segurança e qualidade no seu dia a dia.</p>
+        </div>
+
+        <div class="valor-item">
+          <h3>Inovação</h3>
+          <p>Buscamos soluções modernas para o cuidado com a saúde e o bem-estar.</p>
+        </div>
+
+        <div class="valor-item">
+          <h3>Cuidado</h3>
+          <p>Atendemos diferentes necessidades com atenção, carinho e praticidade.</p>
+        </div>
+      </section>
+
+      <!-- HISTÓRIA + IMAGEM -->
+      <section class="historia-section">
+        <div class="historia-imagem">
+          <img src="img/historia.png" width="150px" alt="História Blue & Care">
+        </div>
+
+        <div class="historia-texto">
+          <h2>Sua Saúde, Nossa Essência.</h2>
+          <p>
+            Acreditamos que cada detalhe importa. Por isso, unimos design clean,
+            produtos modernos e uma identidade visual suave para transmitir a
+            essência da Blue & Care: cuidado completo com leveza, elegância e
+            proximidade.
+          </p>
+          <p>
+            Mais do que uma farmácia, queremos ser uma marca que acompanha você
+            em diferentes momentos da rotina, oferecendo confiança e inovação
+            em cada escolha.
+          </p>
+          <a href="#" class="btn-secundario">FALE CONOSCO</a>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-container">
+
+      <div class="footer-logo">
+        <img src="img/logo completa.png" alt="Blue & Care">
+      </div>
+
+      <div class="footer-section">
+        <h4>QUEM SOMOS?</h4>
+        <p>A Blue & Care</p>
+      </div>
+
+      <div class="footer-section">
+        <h4>INSTITUIÇÃO</h4>
+        <p>Política de Privacidade</p>
+        <p>Termos e Política</p>
+      </div>
+
+      <div class="footer-section">
+        <h4>PRECISA DE AJUDA?</h4>
+        <p>Entre em contato:</p>
+        <p>@ana beatriz</p>
+        <p>@breno nemer</p>
+      </div>
+
+      <div class="footer-social">
+        <div class="social-item">
+          <img src="img/8.png" alt="Instagram">
+          <span>@Blue&Care</span>
+        </div>
+        <div class="social-item">
+          <img src="img/9.png" alt="WhatsApp">
+          <span>(11) 4002-8922</span>
+        </div>
+        <div class="social-item">
+          <img src="img/10.png" alt="TikTok">
+          <span>@Blue&Care</span>
+        </div>
+      </div>
+
+    </div>
+  </footer>
+
+</body>
+</html>
